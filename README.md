@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/perrito-ascii-dark.gif">
-    <img src="assets/perrito-ascii-light.gif" alt="Mi perrita en ASCII animado" width="720">
+    <source media="(prefers-color-scheme: dark)" srcset="assests/perrito-ascii-dark.gif">
+    <img src="assests/perrito-ascii-light.gif" alt="Mi perrito en ASCII animado" width="720">
   </picture>
 </p>
 
