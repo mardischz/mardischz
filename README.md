@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/perrito-ascii-dark.gif">
+    <img src="assets/perrito-ascii-light.gif" alt="Mi perrita en ASCII animado" width="720">
+  </picture>
+</p>
+
 <div align="center" style="background-color:#001F54; padding: 20px; border-radius: 10px;">
   
   <h1 style="color:white; font-size: 40px;"> A little chaos, a little innovation </h1>
